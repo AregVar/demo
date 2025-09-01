@@ -1,0 +1,1 @@
+Ts is my license yo, copyrighted by my and my teacher yo
